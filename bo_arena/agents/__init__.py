@@ -7,6 +7,7 @@ from .random import Random
 from .registry import AGENTS
 from .saasbo import SAASBO
 from .scbo import SCBO
+from .trust_region_vanilla_bo import TrustRegionVanillaBO
 from .turbo import TuRBO
 from .vanilla_bo import VanillaBO
 
@@ -18,6 +19,7 @@ __all__ = [
     "ConstrainedVanillaBO",
     "LinearBO",
     "Random",
+    "TrustRegionVanillaBO",
     "TuRBO",
     "VanillaBO",
 ]

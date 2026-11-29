@@ -7,6 +7,7 @@ from .linear import LinearBO
 from .random import Random
 from .saasbo import SAASBO
 from .scbo import SCBO
+from .trust_region_vanilla_bo import TrustRegionVanillaBO
 from .turbo import TuRBO
 from .vanilla_bo import VanillaBO
 
@@ -18,6 +19,7 @@ AGENTS = {
     "random": Random,
     "saasbo": SAASBO,
     "scbo": SCBO,
+    "trust_region_vanilla_bo": TrustRegionVanillaBO,
     "turbo": TuRBO,
     "vanilla_bo": VanillaBO,
 }
