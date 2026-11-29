@@ -305,6 +305,22 @@ PROBLEM_METADATA: dict[str, ProblemMetadata] = {
             ConstraintSpec("g1", upper=0.0),
         ),
     ),
+    "pressure-vessel": ProblemMetadata(
+        input_dim=4,
+        input_type=ValueType.CONTINUOUS,
+        default_n_initial_points=10,
+        default_n_total_evaluations=100,
+        input_space=ContinuousInputSpace(
+            lower_bounds=np.zeros(4),
+            upper_bounds=np.ones(4),
+        ),
+        constraints=(
+            ConstraintSpec("g0", upper=0.0),
+            ConstraintSpec("g1", upper=0.0),
+            ConstraintSpec("g2", upper=0.0),
+            ConstraintSpec("g3", upper=0.0),
+        ),
+    ),
 }
 
 
